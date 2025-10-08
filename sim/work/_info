@@ -1,0 +1,236 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v3/sim
+valu
+Z0 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z1 !s110 1745174187
+!i10b 1
+!s100 @:7kE5mzcD@lgFP>WNSBK2
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IC>nnO>OTO2FT;:77ZHmjg3
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+S1
+Z4 dC:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/sim
+w1745172065
+Z5 8C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/alu.sv
+Z6 FC:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/alu.sv
+!i122 35
+Z7 L0 1 27
+Z8 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z9 !s108 1745174187.000000
+Z10 !s107 C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/alu.sv|
+Z11 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/alu.sv|
+!i113 1
+Z12 o-work work -sv
+Z13 tCvgOpt 0
+valu_unit
+R0
+!s110 1745172026
+!i10b 1
+!s100 8HE=bibI:k]h213=PAJ>?3
+R2
+Izd0TYzX9Tb4ngT41cSPe]2
+R3
+S1
+R4
+w1745171758
+R5
+R6
+!i122 20
+R7
+R8
+r1
+!s85 0
+31
+!s108 1745172026.000000
+R10
+R11
+!i113 1
+R12
+R13
+vdata_mem
+R0
+Z14 !s110 1745174188
+!i10b 1
+!s100 a>kA:[4:Y4IRbOl[dcRbL1
+R2
+IKT^S63e3bM5l<o7[UPzV70
+R3
+S1
+R4
+w1745173407
+8C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/data_mem.sv
+FC:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/data_mem.sv
+!i122 36
+L0 1 10
+R8
+r1
+!s85 0
+31
+Z15 !s108 1745174188.000000
+!s107 C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/data_mem.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/data_mem.sv|
+!i113 1
+R12
+R13
+vnisc_processor
+R0
+R1
+!i10b 1
+!s100 ggTV`V[F5ZC9CllL^EonW3
+R2
+IGNkQ:Xkj@[`2U4iaT4ggg2
+R3
+S1
+R4
+w1745174179
+8C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/nisc_processor.sv
+FC:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/nisc_processor.sv
+!i122 33
+L0 2 101
+R8
+r1
+!s85 0
+31
+R9
+!s107 C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/nisc_processor.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/nisc_processor.sv|
+!i113 1
+R12
+R13
+vnisc_processor_tb
+R0
+R1
+!i10b 1
+!s100 W;a0O7KMC:Z><8;1FMA0E3
+R2
+I@EZB9^lkGa4h:mIbO9ZcJ3
+R3
+S1
+R4
+w1745167228
+8C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/tb/nisc_processor_tb.sv
+FC:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/tb/nisc_processor_tb.sv
+!i122 34
+L0 4 115
+R8
+r1
+!s85 0
+31
+R9
+!s107 C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/tb/nisc_processor_tb.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/tb/nisc_processor_tb.sv|
+!i113 1
+R12
+R13
+vprog_count
+R0
+R14
+!i10b 1
+!s100 VKOimlS]WhN8aG98AzaVz1
+R2
+IAHJ[H0RQ7Kg7:;TE4KcQA2
+R3
+S1
+R4
+w1745171982
+8C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/prog_count.sv
+FC:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/prog_count.sv
+!i122 39
+Z16 L0 1 17
+R8
+r1
+!s85 0
+31
+R15
+!s107 C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/prog_count.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/prog_count.sv|
+!i113 1
+R12
+R13
+vprog_counter
+R0
+!s110 1745171880
+!i10b 1
+!s100 =9^kEVZEn?`KHOHNN:V6A3
+R2
+IoRDAFe@PHIi<TA=[T_lzN2
+R3
+S1
+R4
+w1745171517
+8C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/prog_counter.sv
+FC:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/prog_counter.sv
+!i122 15
+R16
+R8
+r1
+!s85 0
+31
+!s108 1745171880.000000
+!s107 C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/prog_counter.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/prog_counter.sv|
+!i113 1
+R12
+R13
+vprog_mem
+R0
+R14
+!i10b 1
+!s100 0WVcCH2SZ]29K_naR<ICc0
+R2
+IGiFjWF;B_1SJZd8>o=S2<3
+R3
+S1
+R4
+w1745172327
+8C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/prog_mem.sv
+FC:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/prog_mem.sv
+!i122 37
+L0 1 12
+R8
+r1
+!s85 0
+31
+R15
+!s107 C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/prog_mem.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/prog_mem.sv|
+!i113 1
+R12
+R13
+vreg_bank
+R0
+R14
+!i10b 1
+!s100 h6R?@b6>=W=GeW>=OMlUg0
+R2
+Ib5<RXYEJ79lUdfTjaFRdC2
+R3
+S1
+R4
+w1745171755
+8C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/reg_bank.sv
+FC:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/reg_bank.sv
+!i122 38
+L0 1 29
+R8
+r1
+!s85 0
+31
+R15
+!s107 C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/reg_bank.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/rawsh/university/EE_Y5/ELEC6234_Embedded/cw/code/project_v6/src/reg_bank.sv|
+!i113 1
+R12
+R13
