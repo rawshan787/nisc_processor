@@ -1,5 +1,3 @@
-/*
-
 module nisc_processor (
     input   logic           clk,
     input   logic           n_rst,    // SW9
@@ -9,19 +7,19 @@ module nisc_processor (
 );
     // Internal signals
     logic   [3:0]   prog_addr;
-    logic   [9:0]   prog_instr;
+    logic   [8:0]   prog_instr;
     logic           add;
     logic           lwi;
-    logic           muli;
     logic signed [6:0] imm;
-    logic signed [7:0] alu_result;
+    logic signed [7:0] sum_acc;
+    logic signed [7:0] sum_index;
     logic signed [7:0] wave_data;
     logic signed [7:0] reg_bank [0:1];
+    logic   signed [15:0]   product ;
 
     // Instruction decoding
-    assign  add     = prog_instr[9];
-    assign  lwi     = prog_instr[8];
-    assign  muli    = prog_instr[7];
+    assign  add     = prog_instr[8];
+    assign  lwi     = prog_instr[7];
     assign  imm     = prog_instr[6:0];
     
     // LED output assignment
@@ -44,28 +42,26 @@ module nisc_processor (
         .clk(clk),
         .n_rst(n_rst),
         .enable(enable),
-        .prog_addr(prog_addr),
         .add(add),
         .lwi(lwi),
         .wave_data(wave_data),
-        .alu_result(alu_result),
+        .sum_acc(sum_acc),
+        .product(product[14:7]),
         .reg_bank(reg_bank)
     );
 
     alu alu_ins1 (
-        .lwi(lwi),
-        .add(add),
-        .muli(muli),
         .imm(imm),
         .switches(switches),
         .reg_bank(reg_bank),
-        .alu_result(alu_result)
+        .product(product),
+        .sum_acc(sum_acc),
+        .sum_index(sum_index)
     );
 
     data_mem data_mem_ins1 (
-        .addr(alu_result),
+        .addr(sum_index),
         .wave_data(wave_data)
     );
 
 endmodule
-*/

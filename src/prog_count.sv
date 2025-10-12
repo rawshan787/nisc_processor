@@ -6,14 +6,18 @@ module prog_count (
 );
     always_ff @(posedge(clk) or negedge(n_rst)) begin
         if (!n_rst) begin
-            prog_addr <= 4'b0;
+            prog_addr   <=  4'd0    ;
         end
         else begin
-            if (enable) begin
-                prog_addr <=    (prog_addr == 4'b1111)  ? 
-                                4'b0000                 : 
-                                prog_addr + 4'b0001     ;
+            if (!enable) begin
+                prog_addr   <=  4'd0    ;
             end
+            else if (prog_addr == 4'd11) begin
+                prog_addr   <=  4'd11   ;
+            end
+            else begin
+                prog_addr   <=  prog_addr   + 4'd1  ;
+            end            
         end
     end
 endmodule
